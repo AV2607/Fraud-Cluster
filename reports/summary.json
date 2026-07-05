@@ -1,0 +1,21 @@
+{
+  "accepted": 1191,
+  "clustering": {
+    "cluster_selection_epsilon": 0.0,
+    "metric": "euclidean",
+    "min_cluster_size": 4,
+    "min_samples": null
+  },
+  "clusters": 63,
+  "fraud_alert_clusters": 1,
+  "input_path": "val.zip",
+  "output_dir": "runs\\val_sample",
+  "quality": {
+    "max_brightness": 225.0,
+    "min_blur_score": 35.0,
+    "min_brightness": 35.0,
+    "min_face_score": 0.6,
+    "min_face_size": 64
+  },
+  "rejected": 309
+}
